@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: demo
+  security:
+    user:
+      password: {noop}password
+      name: admin
+      roles: USER, ADMIN
+
+logging:
+  level:
+    org:
+      springframework:
+        security=DEBUG:

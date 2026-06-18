@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko"
+      xmlns:th="http://thymeleaf.org"
+      xmlns:sec="http://thymeleaf.org/extras/spring-security">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<table>
+    <thead>
+    <tr>
+        <td>#</td>
+        <td>회원명</td>
+        <td>이메일</td>
+    </tr>
+    </thead>
+    <tbody>
+    <tr th:each="member : ${members}">
+        <td th:text="${member.id}">id</td>
+        <td th:text="${member.name}">name</td>
+        <td th:text="${member.email}">email</td>
+    </tr>
+    </tbody>
+</table>
+</body>
+</html>
